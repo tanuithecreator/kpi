@@ -42,6 +42,8 @@ export default function FormSummaryProjectInfo(props: FormSummaryProjectInfoProp
   // Support custom labels for project metadata, if defined
   const metadata = envStore.data.getProjectMetadataFieldsAsSimpleDict()
 
+  const extraFieldDefinitions = envStore.data.extra_project_metadata_fields
+
   return (
     <bem.FormView__row>
       <bem.FormView__cell m={['label', 'first']}>{t('Project information')}</bem.FormView__cell>
@@ -167,6 +169,33 @@ export default function FormSummaryProjectInfo(props: FormSummaryProjectInfoProp
                 {props.asset.settings.collects_pii?.label ?? '-'}
               </bem.FormView__cell>
             )}
+          </bem.FormView__group>
+        )}
+
+        {/* extra metadata */}
+        {extraFieldDefinitions?.length > 0 && (
+          <bem.FormView__group m='items'>
+            {extraFieldDefinitions.map((field) => {
+              const settings = props.asset.settings as Record<string, any>
+              const valueEntry = settings[field.name]
+
+              let displayValue = '-'
+
+              if (Array.isArray(valueEntry)) {
+                displayValue = valueEntry.map((item) => item.label || item).join(', ')
+              } else if (valueEntry && typeof valueEntry === 'object') {
+                displayValue = valueEntry.label || '-'
+              } else if (valueEntry) {
+                displayValue = valueEntry
+              }
+
+              return (
+                <bem.FormView__cell m='padding' key={field.name}>
+                  <bem.FormView__label>{envStore.data.getExtraFieldLabel(field)}</bem.FormView__label>
+                  <div dir='auto'>{displayValue}</div>
+                </bem.FormView__cell>
+              )
+            })}
           </bem.FormView__group>
         )}
       </bem.FormView__cell>
