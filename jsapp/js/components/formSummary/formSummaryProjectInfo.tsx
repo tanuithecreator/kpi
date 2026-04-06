@@ -43,6 +43,7 @@ export default function FormSummaryProjectInfo(props: FormSummaryProjectInfoProp
   const metadata = envStore.data.getProjectMetadataFieldsAsSimpleDict()
 
   const extraFieldDefinitions = envStore.data.extra_project_metadata_fields
+  const settings = (props.asset.settings || {}) as Record<string, any>
 
   return (
     <bem.FormView__row>
@@ -176,17 +177,15 @@ export default function FormSummaryProjectInfo(props: FormSummaryProjectInfoProp
         {extraFieldDefinitions?.length > 0 && (
           <bem.FormView__group m='items'>
             {extraFieldDefinitions.map((field) => {
-              const settings = props.asset.settings as Record<string, any>
               const valueEntry = settings[field.name]
-
               let displayValue = '-'
 
               if (Array.isArray(valueEntry)) {
-                displayValue = valueEntry.map((item) => item.label || item).join(', ')
+                displayValue = valueEntry.length > 0 ? valueEntry.map((item) => item.label || item).join(', ') : '-'
               } else if (valueEntry && typeof valueEntry === 'object') {
                 displayValue = valueEntry.label || '-'
               } else if (valueEntry) {
-                displayValue = valueEntry
+                displayValue = String(valueEntry)
               }
 
               return (
