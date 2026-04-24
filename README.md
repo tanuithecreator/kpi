@@ -1,5 +1,7 @@
 # KPI
 
+> **Verst fork notice** — this branch (`verst/main`) is an internal fork of [kobotoolbox/kpi](https://github.com/kobotoolbox/kpi) maintained by Verst Carbon for the Verst Forms product. Upstream Kobo's `main` is tracked as the `upstream` remote. Do not push to the upstream remote.
+
 [![Python Build Status](https://github.com/kobotoolbox/kpi/actions/workflows/pytest.yml/badge.svg?branch=main)](https://github.com/kobotoolbox/kpi/actions?query=workflow%3Apytest+branch%3Amain)
 [![Python Coverage Status](https://coveralls.io/repos/github/kobotoolbox/kpi/badge.svg?branch=main)](https://coveralls.io/github/kobotoolbox/kpi?branch=main)
 [![JavaScript Build Status](https://github.com/kobotoolbox/kpi/actions/workflows/npm-test.yml/badge.svg?branch=main)](https://github.com/kobotoolbox/kpi/actions?query=workflow%3Anpm-test+branch%3Amain)
