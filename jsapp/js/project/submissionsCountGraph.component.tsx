@@ -193,7 +193,7 @@ export default function SubmissionsCountGraph(props: SubmissionsCountGraphProps)
         responsive: true,
         elements: {
           bar: {
-            backgroundColor: '#64c0ff', // $kobo-mid-blue
+            backgroundColor: '#3FBA8E', // $kobo-mid-blue (Verst mid-green)
             borderRadius: 4,
           },
           point: {
