@@ -67,7 +67,7 @@ def export_task_in_background(
             f'Hello {user.username},\n\n'
             f'Your report is complete: {file_url}\n\n'
             'Regards,\n'
-            'KoboToolbox'
+            'Verst Forms'
         )
         subject = export.default_email_subject
         mail.send_mail(

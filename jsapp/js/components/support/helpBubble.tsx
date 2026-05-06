@@ -118,7 +118,7 @@ class HelpBubble extends React.Component<HelpBubbleProps, HelpBubbleState> {
     return htmlString
       .replace('##username##', this.props.username)
       .replace('##user_uid##', this.props.userUid)
-      .replace('##user_full_name##', this.props.userFullName || t('KoboToolbox user'))
+      .replace('##user_full_name##', this.props.userFullName || t('Verst Forms user'))
   }
 
   renderSnippetRow(msg: InAppMessage, clickCallback: (messageUid: string) => void) {
@@ -172,7 +172,7 @@ class HelpBubble extends React.Component<HelpBubbleProps, HelpBubbleState> {
             >
               <i className='k-icon k-icon-help-forum' />
               <header>{t('Community Forum')}</header>
-              <p>{t('Connect with thousands of KoboToolbox users, ask questions, and share ideas.')}</p>
+              <p>{t('Connect with thousands of Verst Forms users, ask questions, and share ideas.')}</p>
             </bem.HelpBubble__rowAnchor>
           )}
 
@@ -184,7 +184,7 @@ class HelpBubble extends React.Component<HelpBubbleProps, HelpBubbleState> {
               onClick={this.close.bind(this)}
             >
               <i className='k-icon k-icon-help-academy' />
-              <header>{t('KoboToolbox Academy')}</header>
+              <header>{t('Verst Forms Academy')}</header>
               <p>{t('Enroll in an online self-paced course designed by Kobo staff experts.')}</p>
             </bem.HelpBubble__rowAnchor>
           )}

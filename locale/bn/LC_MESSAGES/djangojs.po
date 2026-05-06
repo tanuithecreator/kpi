@@ -8,7 +8,7 @@
 # Sk.Humaun Kabir, 2021
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 17:53+0200\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -3658,13 +3658,13 @@ msgstr ""
 msgid "Community Forum"
 msgstr ""
 
-#: .Connect+with+thousands+of+KoboToolbox+users,+ask+questions,+and+share+ideas.
+#: .Connect+with+thousands+of+Verst Forms+users,+ask+questions,+and+share+ideas.
 msgid ""
-"Connect with thousands of KoboToolbox users, ask questions, and share ideas."
+"Connect with thousands of Verst Forms users, ask questions, and share ideas."
 msgstr ""
 
-#: .KoboToolbox+Academy
-msgid "KoboToolbox Academy"
+#: .Verst Forms+Academy
+msgid "Verst Forms Academy"
 msgstr ""
 
 #: .Enroll+in+an+online+self-paced+course+designed+by+Kobo+staff+experts.
@@ -5511,13 +5511,13 @@ msgstr "ইমেইল আবার পাঠানো হয়েছে: ##TIMES
 msgid "Single-Sign On"
 msgstr "সিঙ্গেল সাইনঅন"
 
-#: .Connect+your+KoboToolbox+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
+#: .Connect+your+Verst Forms+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
 msgid ""
-"Connect your KoboToolbox account with your organization's identity provider "
+"Connect your Verst Forms account with your organization's identity provider "
 "for single-sign on (SSO). Afterwards, you will only be able to sign in via "
 "SSO unless you disable this setting here. This will also update your email "
 "address in case your current address is different."
-msgstr "আপনার সংস্থার সিঙ্গেল সাইনঅনের (SSO) যে পরিচয় সেবাদাতা রয়েছে সেটির সাথে আপনার KoboToolbox অ্যাকাউন্টটিযুক্ত করুন। তা করলে তারপর থেকে, এখানে এসে এই সেটিংটি বন্ধ না করা পর্যন্ত আপনি SSO ছাড়া আর কোনো উপায়ে সাইনইন করতে পারবেন না। আপনার বর্তমান ইমেইল অ্যাড্রেসটি ভিন্ন হয়ে থাকলে সেক্ষেত্রে সেটিও আপডেট করা হবে।"
+msgstr "আপনার সংস্থার সিঙ্গেল সাইনঅনের (SSO) যে পরিচয় সেবাদাতা রয়েছে সেটির সাথে আপনার Verst Forms অ্যাকাউন্টটিযুক্ত করুন। তা করলে তারপর থেকে, এখানে এসে এই সেটিংটি বন্ধ না করা পর্যন্ত আপনি SSO ছাড়া আর কোনো উপায়ে সাইনইন করতে পারবেন না। আপনার বর্তমান ইমেইল অ্যাড্রেসটি ভিন্ন হয়ে থাকলে সেক্ষেত্রে সেটিও আপডেট করা হবে।"
 
 #: .Already+connected
 msgid "Already connected"
@@ -6238,9 +6238,9 @@ msgstr "আপনার প্রতিলিপিজনিত মিনিট 
 msgid "File Storage"
 msgstr "ফাইল স্টোরেজ"
 
-#: .Get+up+to+50GB+of+media+storage+on+a+KoboToolbox+public+server.
-msgid "Get up to 50GB of media storage on a KoboToolbox public server."
-msgstr "KoboToolbox-এর পাবলিক কোনো সার্ভারে পাবেন ৫০জিবি পর্যন্ত মিডিয়া স্টোরেজ।"
+#: .Get+up+to+50GB+of+media+storage+on+a+Verst Forms+public+server.
+msgid "Get up to 50GB of media storage on a Verst Forms public server."
+msgstr "Verst Forms-এর পাবলিক কোনো সার্ভারে পাবেন ৫০জিবি পর্যন্ত মিডিয়া স্টোরেজ।"
 
 #: .Buy+now
 msgid "Buy now"

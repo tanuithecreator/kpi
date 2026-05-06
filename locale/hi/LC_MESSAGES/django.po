@@ -13,7 +13,7 @@
 # zeeshan azmi <zishan.azmi@webaccessglobal.com>, 2017
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 16:30+0000\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -133,7 +133,7 @@ msgstr ""
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_message.txt:3
 msgid ""
-"To confirm the new email address associated with your KoboToolbox account, "
+"To confirm the new email address associated with your Verst Forms account, "
 "please follow the link below."
 msgstr "अपने कोबोटूलबॉक्स खाते के साथ जुड़े नए ईमेल की पुष्टि करने के लिए कृपया नीचे दिए गए लिंक पर जाएँ।"
 
@@ -153,12 +153,12 @@ msgid "Best,"
 msgstr "शुभकामनाएँ,"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:10
-msgid "Thanks for signing up with KoboToolbox!"
+msgid "Thanks for signing up with Verst Forms!"
 msgstr "कोबोटूलबॉक्स के साथ साइन अप करने के लिए धन्यवाद!"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:12
 msgid ""
-"Confirming your account will give you access to KoboToolbox applications. "
+"Confirming your account will give you access to Verst Forms applications. "
 "Please visit the following URL to finish activation of your new account."
 msgstr "आपके खाते की पुष्टि करने से आप कोबोटूलबॉक्स एप्लीकेशंस का इस्तेमाल कर सकेंगे। अपने नए खाते के सक्रियण को पूरा करने के लिए कृपया निम्नलिखित URL पर जाएँ।"
 
@@ -169,28 +169,28 @@ msgstr ""
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:25
 msgid ""
-"For help getting started, check out the KoboToolbox user documentation: "
+"For help getting started, check out the Verst Forms user documentation: "
 "https://support.kobotoolbox.com"
 msgstr ""
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:27
 msgid ""
-"You can also join the KoboToolbox community forum to ask questions, share "
+"You can also join the Verst Forms community forum to ask questions, share "
 "solutions, and chat with thousands of users: "
 "https://community.kobotoolbox.org"
 msgstr "प्रश्न पूछने, समाधान साझा करने, और हज़ारों उपयोगकर्ताओं से बातचीत करने के लिए आप कोबोटूलबॉक्स सामुदायिक मंच से भी जुड़ सकते हैं: https://community.kobotoolbox.org"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_subject.txt:10
-msgid "Activate your KoboToolbox Account"
+msgid "Activate your Verst Forms Account"
 msgstr "अपने कोबोटूलबॉक्स खाते को सक्रिय करें"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_subject.txt:3
-msgid "KoboToolbox account email address verification"
+msgid "Verst Forms account email address verification"
 msgstr "कोबोटूलबॉक्स खाता ईमेल पता सत्यापन"
 
 #: kobo/apps/accounts/templates/account/email/password_reset_key_message.txt:4
 #: kobo/apps/accounts/templates/account/email/unknown_account_message.txt:5
-msgid "Hello from KoboToolbox,"
+msgid "Hello from Verst Forms,"
 msgstr "कोबोटूलबॉक्स का नमस्कार,"
 
 #: kobo/apps/accounts/templates/account/email/password_reset_key_message.txt:6
@@ -213,13 +213,13 @@ msgid ""
 msgstr "यदि आपने पासवर्ड रीसेट का अनुरोध नहीं किया है, तो आप इस ईमेल को सुरक्षित रूप से अनदेखा कर सकते हैं।"
 
 #: kobo/apps/accounts/templates/account/email/password_reset_key_subject.txt:3
-msgid "KoboToolbox Password Reset"
+msgid "Verst Forms Password Reset"
 msgstr "कोबोटूलबॉक्स पासवर्ड रीसेट"
 
 #: kobo/apps/accounts/templates/account/email/unknown_account_message.txt:6
 msgid ""
 "You are receiving this email because you or someone else has requested a "
-"password for their KoboToolbox account."
+"password for their Verst Forms account."
 msgstr "आपको यह ईमेल इसलिए मिल रही है क्योंकि आपने या किसी और ने उनके कोबोटूलबॉक्स खाते के लिए पासवर्ड का अनुरोध किया है।"
 
 #: kobo/apps/accounts/templates/account/email/unknown_account_message.txt:7
@@ -233,11 +233,11 @@ msgstr "परंतु, हमारे डेटाबेस में %(email
 msgid ""
 "If it was you, please try another email address you might have used to "
 "create your account, or double check that your account was not registered on"
-" a different KoboToolbox server."
+" a different Verst Forms server."
 msgstr "अगर यह आप थे, तो कृपया किसी अन्य ईमेल पते से कोशिश करें जिसे शायद आपने खाता बनाने के लिए प्रयोग किया होगा, या फिर से जांच कर लें कि आपका खाता एक अन्य कोबोटूलबॉक्स सर्वर पर तो पंजीकृत नहीं था।"
 
 #: kobo/apps/accounts/templates/account/email/unknown_account_subject.txt:3
-msgid "KoboToolbox Password Reset Unsuccessful"
+msgid "Verst Forms Password Reset Unsuccessful"
 msgstr "कोबोटूलबॉक्स पासवर्ड रीसेट असफल"
 
 #: kobo/apps/accounts/templates/account/email_confirm.html:18
@@ -385,7 +385,7 @@ msgstr "अपने SSO खाते का प्रबंधन करें"
 
 #: kobo/apps/accounts/templates/socialaccount/connections.html:15
 msgid ""
-"You can sign in to your KoboToolbox account using any of the following SSO "
+"You can sign in to your Verst Forms account using any of the following SSO "
 "providers:"
 msgstr "आप अपने कोबोटूलबॉक्स खाते में निम्नलिखित किसी भी SSO प्रदाताओं का उपयोग करके साइन इन कर सकते हैं:"
 
@@ -408,7 +408,7 @@ msgstr "सिंगल साइन ऑन (Single Sign On) स्थापि�
 #: kobo/apps/accounts/templates/socialaccount/login.html:16
 #, python-format
 msgid ""
-"Click the button below to connect your KoboToolbox account with your "
+"Click the button below to connect your Verst Forms account with your "
 "%(appname)s account."
 msgstr "अपने कोबोटूलबॉक्स खाते को अपने %(appname)s खाते से जोड़ने के लिए नीचे दिए बटन पर क्लिक करें।"
 
@@ -427,7 +427,7 @@ msgstr "से लॉग इन करें "
 
 #: kobo/apps/accounts/templates/socialaccount/login.html:29
 #, python-format
-msgid "Log in to KoboToolbox with your %(appname)s account."
+msgid "Log in to Verst Forms with your %(appname)s account."
 msgstr "अपने %(appname)s खाते से कोबोटूलबॉक्स में लॉग इन करें।"
 
 #: kobo/apps/accounts/templates/socialaccount/login.html:39
@@ -436,16 +436,16 @@ msgstr "पीछे जाएँ"
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:11
 #, python-format
-msgid "Welcome to KoboToolbox, %(username)s!"
+msgid "Welcome to Verst Forms, %(username)s!"
 msgstr "कोबोटूलबॉक्स में स्वागत है, %(username)s!"
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:13
-msgid "Welcome to KoboToolbox!"
+msgid "Welcome to Verst Forms!"
 msgstr "कोबोटूलबॉक्स में स्वागत है!"
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:18
 #, python-format
-msgid "You are about to use your %(appname)s account to login to KoboToolbox."
+msgid "You are about to use your %(appname)s account to login to Verst Forms."
 msgstr "कोबोटूलबॉक्स में लॉगिन करने के लिए आप अपना %(appname)s खाता इस्तेमाल करने वाले हैं।"
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:18
@@ -2150,7 +2150,7 @@ msgstr ""
 #, python-format
 msgid ""
 "If you already have an account (or have several accounts), please sign in "
-"with the correct account. If you don't already have a KoboToolbox account, "
+"with the correct account. If you don't already have a Verst Forms account, "
 "you can create one <a href=\"%(base_url)s/accounts/signup/\" "
 "target=\"_blank\">here</a>. After creating your account, click on the link "
 "below to accept the invite."
@@ -2216,7 +2216,7 @@ msgstr ""
 #: kobo/apps/organizations/templates/emails/unregistered_user_invite.txt:4
 #, python-format
 msgid ""
-"We’d like to give you a warm welcome to KoboToolbox. You’re invited to join "
+"We’d like to give you a warm welcome to Verst Forms. You’re invited to join "
 "%(organization_name)s organization as %(recipient_role)s with "
 "%(recipient_username)s."
 msgstr ""
@@ -2244,15 +2244,15 @@ msgid ""
 msgstr ""
 
 #: kobo/apps/project_ownership/models/invite.py:98
-msgid "KoboToolbox project ownership transfer accepted"
+msgid "Verst Forms project ownership transfer accepted"
 msgstr "कोबोटूलबॉक्स परियोजना स्वामित्व स्थानांतरण स्वीकृत"
 
 #: kobo/apps/project_ownership/models/invite.py:133
-msgid "Action required: KoboToolbox project ownership transfer request"
+msgid "Action required: Verst Forms project ownership transfer request"
 msgstr "आवश्यक कार्यवाही: कोबोटूलबॉक्स परियोजना स्वामित्व स्थानांतरण अनुरोध"
 
 #: kobo/apps/project_ownership/models/invite.py:160
-msgid "KoboToolbox project ownership transfer incomplete"
+msgid "Verst Forms project ownership transfer incomplete"
 msgstr "कोबोटूलबॉक्स परियोजना स्वामित्व स्थानांतरण अधूरा है"
 
 #: kobo/apps/project_ownership/models/transfer.py:251
@@ -2717,7 +2717,7 @@ msgid "Instagram"
 msgstr "इंस्टाग्राम"
 
 #: kobo/static_lists.py:370
-msgid "I want to receive occasional updates about KoboToolbox"
+msgid "I want to receive occasional updates about Verst Forms"
 msgstr "मैं कोबोटूलबॉक्स के बारे में समय-समय पर अपडेट प्राप्त करना चाहता हूं"
 
 #: kpi/authentication.py:70

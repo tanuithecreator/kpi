@@ -418,7 +418,7 @@ const environmentResponse: EnvironmentResponse = {
     {
       name: 'newsletter_subscription',
       required: false,
-      label: 'I want to receive occasional updates about KoboToolbox',
+      label: 'I want to receive occasional updates about Verst Forms',
     },
   ],
   social_apps: [],

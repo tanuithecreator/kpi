@@ -6,6 +6,7 @@ import DocumentTitle from 'react-document-title'
 import { queryClient } from '#/api/queryClient'
 import bem from '#/bem'
 import AccountMenu from '#/components/header/accountMenu'
+import SourceAvailableFooter from '#/components/common/sourceAvailableFooter'
 import MainHeaderBase from '#/components/header/mainHeaderBase.component'
 import MainHeaderLogo from '#/components/header/mainHeaderLogo.component'
 import sessionStore from '#/stores/session'
@@ -24,7 +25,7 @@ interface BasicLayoutProps {
  */
 export default function BasicLayout(props: BasicLayoutProps) {
   return (
-    <DocumentTitle title='KoboToolbox'>
+    <DocumentTitle title='Verst Forms'>
       <QueryClientProvider client={queryClient}>
         <MantineProvider theme={themeKobo}>
           <Tracking />
@@ -42,6 +43,7 @@ export default function BasicLayout(props: BasicLayoutProps) {
             </MainHeaderBase>
 
             <bem.PageWrapper__content className='mdl-layout__content'>{props.children}</bem.PageWrapper__content>
+            <SourceAvailableFooter />
           </bem.PageWrapper>
         </MantineProvider>
       </QueryClientProvider>

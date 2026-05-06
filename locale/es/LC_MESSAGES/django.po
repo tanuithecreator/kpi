@@ -25,7 +25,7 @@
 # Walter Shilman, 2022
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 16:30+0000\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -145,9 +145,9 @@ msgstr ""
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_message.txt:3
 msgid ""
-"To confirm the new email address associated with your KoboToolbox account, "
+"To confirm the new email address associated with your Verst Forms account, "
 "please follow the link below."
-msgstr "Utiliza el siguiente enlace para confirmar la nueva dirección de correo electrónico asociada a tu cuenta de KoboToolbox."
+msgstr "Utiliza el siguiente enlace para confirmar la nueva dirección de correo electrónico asociada a tu cuenta de Verst Forms."
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_message.txt:7
 msgid ""
@@ -165,14 +165,14 @@ msgid "Best,"
 msgstr "Atentamente,"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:10
-msgid "Thanks for signing up with KoboToolbox!"
-msgstr "¡Gracias por registrarte en KoboToolbox!"
+msgid "Thanks for signing up with Verst Forms!"
+msgstr "¡Gracias por registrarte en Verst Forms!"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:12
 msgid ""
-"Confirming your account will give you access to KoboToolbox applications. "
+"Confirming your account will give you access to Verst Forms applications. "
 "Please visit the following URL to finish activation of your new account."
-msgstr "La confirmación de tu cuenta te dará acceso a las aplicaciones de KoboToolbox. Ve a la siguiente URL para finalizar la activación de tu nueva cuenta."
+msgstr "La confirmación de tu cuenta te dará acceso a las aplicaciones de Verst Forms. Ve a la siguiente URL para finalizar la activación de tu nueva cuenta."
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:16
 #| msgid "Username"
@@ -181,29 +181,29 @@ msgstr ""
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:25
 msgid ""
-"For help getting started, check out the KoboToolbox user documentation: "
+"For help getting started, check out the Verst Forms user documentation: "
 "https://support.kobotoolbox.com"
 msgstr ""
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_message.txt:27
 msgid ""
-"You can also join the KoboToolbox community forum to ask questions, share "
+"You can also join the Verst Forms community forum to ask questions, share "
 "solutions, and chat with thousands of users: "
 "https://community.kobotoolbox.org"
-msgstr "También, puedes unirte al foro de la comunidad de KoboToolbox para hacer preguntas, compartir soluciones y hablar con miles de usuarios: https://community.kobotoolbox.org"
+msgstr "También, puedes unirte al foro de la comunidad de Verst Forms para hacer preguntas, compartir soluciones y hablar con miles de usuarios: https://community.kobotoolbox.org"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_signup_subject.txt:10
-msgid "Activate your KoboToolbox Account"
-msgstr "Activar tu cuenta de KoboToolbox"
+msgid "Activate your Verst Forms Account"
+msgstr "Activar tu cuenta de Verst Forms"
 
 #: kobo/apps/accounts/templates/account/email/email_confirmation_subject.txt:3
-msgid "KoboToolbox account email address verification"
-msgstr "Verificación de la dirección de correo electrónico de la cuenta de KoboToolbox"
+msgid "Verst Forms account email address verification"
+msgstr "Verificación de la dirección de correo electrónico de la cuenta de Verst Forms"
 
 #: kobo/apps/accounts/templates/account/email/password_reset_key_message.txt:4
 #: kobo/apps/accounts/templates/account/email/unknown_account_message.txt:5
-msgid "Hello from KoboToolbox,"
-msgstr "Saludos de parte de KoboToolbox:"
+msgid "Hello from Verst Forms,"
+msgstr "Saludos de parte de Verst Forms:"
 
 #: kobo/apps/accounts/templates/account/email/password_reset_key_message.txt:6
 msgid "We’ve received a password reset request for your user account."
@@ -225,14 +225,14 @@ msgid ""
 msgstr "Si no solicitaste restablecer tu contraseña, ignora este correo electrónico."
 
 #: kobo/apps/accounts/templates/account/email/password_reset_key_subject.txt:3
-msgid "KoboToolbox Password Reset"
-msgstr "Restablecer contraseña de KoboToolbox"
+msgid "Verst Forms Password Reset"
+msgstr "Restablecer contraseña de Verst Forms"
 
 #: kobo/apps/accounts/templates/account/email/unknown_account_message.txt:6
 msgid ""
 "You are receiving this email because you or someone else has requested a "
-"password for their KoboToolbox account."
-msgstr "Recibes este correo electrónico porque tú u otra persona solicitó una contraseña para la cuenta de KoboToolbox."
+"password for their Verst Forms account."
+msgstr "Recibes este correo electrónico porque tú u otra persona solicitó una contraseña para la cuenta de Verst Forms."
 
 #: kobo/apps/accounts/templates/account/email/unknown_account_message.txt:7
 #, python-format
@@ -245,12 +245,12 @@ msgstr "Sin embargo, no tenemos ningún registro de la cuenta con el correo elec
 msgid ""
 "If it was you, please try another email address you might have used to "
 "create your account, or double check that your account was not registered on"
-" a different KoboToolbox server."
-msgstr "Si fuiste tú, prueba con otra dirección de correo electrónico que hayas utilizado para crear tu cuenta o verifica que tu cuenta no esté registrada en otro servidor de KoboToolbox."
+" a different Verst Forms server."
+msgstr "Si fuiste tú, prueba con otra dirección de correo electrónico que hayas utilizado para crear tu cuenta o verifica que tu cuenta no esté registrada en otro servidor de Verst Forms."
 
 #: kobo/apps/accounts/templates/account/email/unknown_account_subject.txt:3
-msgid "KoboToolbox Password Reset Unsuccessful"
-msgstr "Restablecimiento de la contraseña de KoboToolbox fallido"
+msgid "Verst Forms Password Reset Unsuccessful"
+msgstr "Restablecimiento de la contraseña de Verst Forms fallido"
 
 #: kobo/apps/accounts/templates/account/email_confirm.html:18
 msgid "Confirm E-mail Address"
@@ -397,9 +397,9 @@ msgstr "Gestionar tu cuenta SSO"
 
 #: kobo/apps/accounts/templates/socialaccount/connections.html:15
 msgid ""
-"You can sign in to your KoboToolbox account using any of the following SSO "
+"You can sign in to your Verst Forms account using any of the following SSO "
 "providers:"
-msgstr "Puedes iniciar sesión en tu cuenta de KoboToolbox utilizando cualquiera de los siguientes proveedores de SSO:"
+msgstr "Puedes iniciar sesión en tu cuenta de Verst Forms utilizando cualquiera de los siguientes proveedores de SSO:"
 
 #: kobo/apps/accounts/templates/socialaccount/connections.html:39
 msgid "Remove"
@@ -420,9 +420,9 @@ msgstr "Configurar el inicio de sesión único"
 #: kobo/apps/accounts/templates/socialaccount/login.html:16
 #, python-format
 msgid ""
-"Click the button below to connect your KoboToolbox account with your "
+"Click the button below to connect your Verst Forms account with your "
 "%(appname)s account."
-msgstr "Haz clic en el siguiente botón para conectar tu cuenta de KoboToolbox con tu cuenta de %(appname)s."
+msgstr "Haz clic en el siguiente botón para conectar tu cuenta de Verst Forms con tu cuenta de %(appname)s."
 
 #: kobo/apps/accounts/templates/socialaccount/login.html:18
 msgid "This will allow you to use single sign-on (SSO) in the future."
@@ -439,8 +439,8 @@ msgstr "Iniciar sesión con "
 
 #: kobo/apps/accounts/templates/socialaccount/login.html:29
 #, python-format
-msgid "Log in to KoboToolbox with your %(appname)s account."
-msgstr "Inicia sesión en KoboToolbox con tu cuenta de %(appname)s."
+msgid "Log in to Verst Forms with your %(appname)s account."
+msgstr "Inicia sesión en Verst Forms con tu cuenta de %(appname)s."
 
 #: kobo/apps/accounts/templates/socialaccount/login.html:39
 msgid "go back"
@@ -448,17 +448,17 @@ msgstr "volver"
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:11
 #, python-format
-msgid "Welcome to KoboToolbox, %(username)s!"
-msgstr "¡Te damos la bienvenida a KoboToolbox, %(username)s!"
+msgid "Welcome to Verst Forms, %(username)s!"
+msgstr "¡Te damos la bienvenida a Verst Forms, %(username)s!"
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:13
-msgid "Welcome to KoboToolbox!"
-msgstr "¡Te damos la bienvenida a KoboToolbox!"
+msgid "Welcome to Verst Forms!"
+msgstr "¡Te damos la bienvenida a Verst Forms!"
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:18
 #, python-format
-msgid "You are about to use your %(appname)s account to login to KoboToolbox."
-msgstr "Vas a utilizar tu cuenta de %(appname)s para iniciar sesión en KoboToolbox."
+msgid "You are about to use your %(appname)s account to login to Verst Forms."
+msgstr "Vas a utilizar tu cuenta de %(appname)s para iniciar sesión en Verst Forms."
 
 #: kobo/apps/accounts/templates/socialaccount/signup.html:18
 msgid "As a final step, please complete the following form"
@@ -2162,7 +2162,7 @@ msgstr ""
 #, python-format
 msgid ""
 "If you already have an account (or have several accounts), please sign in "
-"with the correct account. If you don't already have a KoboToolbox account, "
+"with the correct account. If you don't already have a Verst Forms account, "
 "you can create one <a href=\"%(base_url)s/accounts/signup/\" "
 "target=\"_blank\">here</a>. After creating your account, click on the link "
 "below to accept the invite."
@@ -2228,7 +2228,7 @@ msgstr ""
 #: kobo/apps/organizations/templates/emails/unregistered_user_invite.txt:4
 #, python-format
 msgid ""
-"We’d like to give you a warm welcome to KoboToolbox. You’re invited to join "
+"We’d like to give you a warm welcome to Verst Forms. You’re invited to join "
 "%(organization_name)s organization as %(recipient_role)s with "
 "%(recipient_username)s."
 msgstr ""
@@ -2256,16 +2256,16 @@ msgid ""
 msgstr ""
 
 #: kobo/apps/project_ownership/models/invite.py:98
-msgid "KoboToolbox project ownership transfer accepted"
-msgstr "Se acepta la transferencia de propiedad del proyecto KoboToolbox"
+msgid "Verst Forms project ownership transfer accepted"
+msgstr "Se acepta la transferencia de propiedad del proyecto Verst Forms"
 
 #: kobo/apps/project_ownership/models/invite.py:133
-msgid "Action required: KoboToolbox project ownership transfer request"
-msgstr "Acción obligatoria: Solicitud de transferencia de propiedad del proyecto KoboToolbox"
+msgid "Action required: Verst Forms project ownership transfer request"
+msgstr "Acción obligatoria: Solicitud de transferencia de propiedad del proyecto Verst Forms"
 
 #: kobo/apps/project_ownership/models/invite.py:160
-msgid "KoboToolbox project ownership transfer incomplete"
-msgstr "Transferencia de la propiedad del proyecto KoboToolbox incompleta"
+msgid "Verst Forms project ownership transfer incomplete"
+msgstr "Transferencia de la propiedad del proyecto Verst Forms incompleta"
 
 #: kobo/apps/project_ownership/models/transfer.py:251
 msgid "Project ownership transferred"
@@ -2730,8 +2730,8 @@ msgid "Instagram"
 msgstr "Instagram"
 
 #: kobo/static_lists.py:370
-msgid "I want to receive occasional updates about KoboToolbox"
-msgstr "Quiero recibir actualizaciones ocasionales sobre KoboToolbox"
+msgid "I want to receive occasional updates about Verst Forms"
+msgstr "Quiero recibir actualizaciones ocasionales sobre Verst Forms"
 
 #: kpi/authentication.py:70
 #| msgid "Invalid token."

@@ -115,7 +115,7 @@ export interface AssetResponseReportCustom {
 }
 
 /**
- * A name of the report type as KoboToolbox understands it.
+ * A name of the report type as Verst Forms understands it.
  */
 export type ReportStyleName =
   | 'vertical'

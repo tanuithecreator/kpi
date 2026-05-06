@@ -98,7 +98,7 @@ class EmailContentModelTestCase(TestCase):
             'password2': username,
             'username': username,
         }
-        default = 'Thanks for signing up with KoboToolbox!'
+        default = 'Thanks for signing up with Verst Forms!'
         # This is unreliable. On commit
         # 3d4dbdd4ac16b5739237fd9957d0140f50f17280, this assertion passes when
         # the entire test suite is run, but it fails when the this unit test is
@@ -115,7 +115,7 @@ class EmailContentModelTestCase(TestCase):
         self.client.login(username=user.username, password=user.password)
         self.client.get(reverse('account_email_verification_sent'))
         assert len(mail.outbox) == 1
-        assert mail.outbox[0].subject == 'Activate your KoboToolbox Account'
+        assert mail.outbox[0].subject == 'Activate your Verst Forms Account'
         assert email_content.content in mail.outbox[0].body
         assert default not in mail.outbox[0].body
 
@@ -143,13 +143,13 @@ class EmailContentModelTestCase(TestCase):
             'password2': username,
             'username': username,
         }
-        default_subject = 'Activate your KoboToolbox Account'
-        default_greeting = 'Welcome to KoboToolbox!'
+        default_subject = 'Activate your Verst Forms Account'
+        default_greeting = 'Welcome to Verst Forms!'
         default_body = (
             'To get started, please activate your account by clicking the link below:'
         )
         default_closing = (
-            'To get the most out of KoboToolbox, check out the following resources '
+            'To get the most out of Verst Forms, check out the following resources '
             'and join the community:'
         )
         request = self.client.post(self.signup_url, data)
@@ -162,4 +162,4 @@ class EmailContentModelTestCase(TestCase):
         assert default_greeting in mail.outbox[0].body
         assert default_body in mail.outbox[0].body
         assert default_closing in mail.outbox[0].body
-        assert 'Thanks for signing up!\nThe KoboToolbox Team' in mail.outbox[0].body
+        assert 'Thanks for signing up!\nThe Verst Forms Team' in mail.outbox[0].body

@@ -9,7 +9,7 @@ Please see the LICENSE file in this directory for more details. A copy is availa
 https://github.com/kobotoolbox/kpi/blob/release/2.024.25/kobo/apps/openrosa/LICENSE.
 
 Please refer to [kobo-install](https://github.com/kobotoolbox/kobo-install) for
-instructions on how to install KoboToolbox.
+instructions on how to install Verst Forms.
 
 ⚠️ _Note_: Starting from version [2.024.25](https://github.com/kobotoolbox/kpi/releases/tag/2.024.25),
 the [KoboCAT](https://github.com/kobotoolbox/kobocat/) Django project has been consolidated into KPI as an application called **openrosa** ([see notes](./MIGRATION_AS_DJANGO_APP.md)).

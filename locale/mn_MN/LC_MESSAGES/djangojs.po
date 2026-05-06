@@ -3,7 +3,7 @@
 # Tselmeg Chuluunbaatar, 2022
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-11-22 20:42-0400\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -1941,9 +1941,9 @@ msgid ""
 " information"
 msgstr ""
 
-#: .Help+KoboToolbox+improve+this+product+by+sharing+the+sector+and+country+where+this+project+will+be+deployed.
+#: .Help+Verst Forms+improve+this+product+by+sharing+the+sector+and+country+where+this+project+will+be+deployed.
 msgid ""
-"Help KoboToolbox improve this product by sharing the sector and country "
+"Help Verst Forms improve this product by sharing the sector and country "
 "where this project will be deployed."
 msgstr ""
 
@@ -3281,8 +3281,8 @@ msgstr ""
 msgid "Help Resources"
 msgstr ""
 
-#: .KoboToolbox+Help+Center
-msgid "KoboToolbox Help Center"
+#: .Verst Forms+Help+Center
+msgid "Verst Forms Help Center"
 msgstr ""
 
 #: .A+vast+collection+of+user+support+articles+and+tutorials+related+to+Kobo
@@ -3290,8 +3290,8 @@ msgid ""
 "A vast collection of user support articles and tutorials related to Kobo"
 msgstr ""
 
-#: .KoboToolbox+Community+Forum
-msgid "KoboToolbox Community Forum"
+#: .Verst Forms+Community+Forum
+msgid "Verst Forms Community Forum"
 msgstr ""
 
 #: .Post+your+questions+to+get+answers+from+experienced+Kobo+users+around+the+world

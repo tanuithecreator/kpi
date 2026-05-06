@@ -99,7 +99,7 @@ export default class MyLibraryRoute extends React.Component<{}, MyLibraryStoreDa
     }
 
     return (
-      <DocumentTitle title={`${t('My Library')} | KoboToolbox`}>
+      <DocumentTitle title={`${t('My Library')} | Verst Forms`}>
         <Dropzone
           onDrop={this.onFileDrop.bind(this)}
           disableClick

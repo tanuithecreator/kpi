@@ -10,7 +10,7 @@
 # Przemysław Gumułka <p.gumulka@psubraty.pl>, 2018
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 17:53+0200\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -3660,13 +3660,13 @@ msgstr ""
 msgid "Community Forum"
 msgstr ""
 
-#: .Connect+with+thousands+of+KoboToolbox+users,+ask+questions,+and+share+ideas.
+#: .Connect+with+thousands+of+Verst Forms+users,+ask+questions,+and+share+ideas.
 msgid ""
-"Connect with thousands of KoboToolbox users, ask questions, and share ideas."
+"Connect with thousands of Verst Forms users, ask questions, and share ideas."
 msgstr ""
 
-#: .KoboToolbox+Academy
-msgid "KoboToolbox Academy"
+#: .Verst Forms+Academy
+msgid "Verst Forms Academy"
 msgstr ""
 
 #: .Enroll+in+an+online+self-paced+course+designed+by+Kobo+staff+experts.
@@ -5513,13 +5513,13 @@ msgstr "E-mail został wysłany ponownie: ##TIMESTAMP##"
 msgid "Single-Sign On"
 msgstr "Pojedyncze logowanie"
 
-#: .Connect+your+KoboToolbox+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
+#: .Connect+your+Verst Forms+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
 msgid ""
-"Connect your KoboToolbox account with your organization's identity provider "
+"Connect your Verst Forms account with your organization's identity provider "
 "for single-sign on (SSO). Afterwards, you will only be able to sign in via "
 "SSO unless you disable this setting here. This will also update your email "
 "address in case your current address is different."
-msgstr "Połącz swoje konto KoboToolbox z dostawcą tożsamości dla swojej organizacji, aby używać funkcji pojedynczego logowania (SSO). Następnie będzie można logować się tylko przez SSO, chyba że wyłączysz to ustawienie tutaj. Spowoduje to również aktualizację Twojego adresu e-mail w przypadku gdy aktualny adres jest inny."
+msgstr "Połącz swoje konto Verst Forms z dostawcą tożsamości dla swojej organizacji, aby używać funkcji pojedynczego logowania (SSO). Następnie będzie można logować się tylko przez SSO, chyba że wyłączysz to ustawienie tutaj. Spowoduje to również aktualizację Twojego adresu e-mail w przypadku gdy aktualny adres jest inny."
 
 #: .Already+connected
 msgid "Already connected"
@@ -6240,9 +6240,9 @@ msgstr "Zwiększ liczbę minut transkrypcji i znaków tłumaczenia."
 msgid "File Storage"
 msgstr "Przechowywanie plików"
 
-#: .Get+up+to+50GB+of+media+storage+on+a+KoboToolbox+public+server.
-msgid "Get up to 50GB of media storage on a KoboToolbox public server."
-msgstr "Uzyskaj do 50 GB miejsca na przechowywanie danych na publicznym serwerze KoboToolbox."
+#: .Get+up+to+50GB+of+media+storage+on+a+Verst Forms+public+server.
+msgid "Get up to 50GB of media storage on a Verst Forms public server."
+msgstr "Uzyskaj do 50 GB miejsca na przechowywanie danych na publicznym serwerze Verst Forms."
 
 #: .Buy+now
 msgid "Buy now"

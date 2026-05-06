@@ -6,7 +6,7 @@
 # Tino Kreutzer <tino.kreutzer@kobotoolbox.org>, 2017
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 17:53+0200\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -3656,13 +3656,13 @@ msgstr ""
 msgid "Community Forum"
 msgstr ""
 
-#: .Connect+with+thousands+of+KoboToolbox+users,+ask+questions,+and+share+ideas.
+#: .Connect+with+thousands+of+Verst Forms+users,+ask+questions,+and+share+ideas.
 msgid ""
-"Connect with thousands of KoboToolbox users, ask questions, and share ideas."
+"Connect with thousands of Verst Forms users, ask questions, and share ideas."
 msgstr ""
 
-#: .KoboToolbox+Academy
-msgid "KoboToolbox Academy"
+#: .Verst Forms+Academy
+msgid "Verst Forms Academy"
 msgstr ""
 
 #: .Enroll+in+an+online+self-paced+course+designed+by+Kobo+staff+experts.
@@ -5509,13 +5509,13 @@ msgstr "邮件再次被发送于：##TIMESTAMP##"
 msgid "Single-Sign On"
 msgstr "单一登入"
 
-#: .Connect+your+KoboToolbox+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
+#: .Connect+your+Verst Forms+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
 msgid ""
-"Connect your KoboToolbox account with your organization's identity provider "
+"Connect your Verst Forms account with your organization's identity provider "
 "for single-sign on (SSO). Afterwards, you will only be able to sign in via "
 "SSO unless you disable this setting here. This will also update your email "
 "address in case your current address is different."
-msgstr "将你的KoboToolbox帐户与你组织的身份提供商连接以进行单点登录 (SSO)。此后，除非你禁用此设置，你将只能通过SSO登录。如果当前的邮箱不匹配，这也会更新你的邮箱地址。"
+msgstr "将你的Verst Forms帐户与你组织的身份提供商连接以进行单点登录 (SSO)。此后，除非你禁用此设置，你将只能通过SSO登录。如果当前的邮箱不匹配，这也会更新你的邮箱地址。"
 
 #: .Already+connected
 msgid "Already connected"
@@ -6236,9 +6236,9 @@ msgstr "增加你的转录分钟数和翻译字符数。"
 msgid "File Storage"
 msgstr "文件存储"
 
-#: .Get+up+to+50GB+of+media+storage+on+a+KoboToolbox+public+server.
-msgid "Get up to 50GB of media storage on a KoboToolbox public server."
-msgstr "在KoboToolbox公共服务器上获得最大50GB的媒体存储空间。"
+#: .Get+up+to+50GB+of+media+storage+on+a+Verst Forms+public+server.
+msgid "Get up to 50GB of media storage on a Verst Forms public server."
+msgstr "在Verst Forms公共服务器上获得最大50GB的媒体存储空间。"
 
 #: .Buy+now
 msgid "Buy now"

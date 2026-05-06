@@ -5,7 +5,7 @@
 # DRK LV Badisches Rotes Kreuz, 2021
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-10-09 17:27+0000\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -3623,18 +3623,18 @@ msgstr "Keine Exporteinstellungen ausgewählt"
 msgid "Help Resources"
 msgstr "Hilfsmittel"
 
-#: .KoboToolbox+Help+Center
-msgid "KoboToolbox Help Center"
-msgstr "KoboToolbox Hilfe-Center"
+#: .Verst Forms+Help+Center
+msgid "Verst Forms Help Center"
+msgstr "Verst Forms Hilfe-Center"
 
 #: .A+vast+collection+of+user+support+articles+and+tutorials+related+to+Kobo
 msgid ""
 "A vast collection of user support articles and tutorials related to Kobo"
 msgstr "Eine umfangreiche Sammlung von Artikeln zur Benutzerunterstützung und Anleitungen zu Kobo"
 
-#: .KoboToolbox+Community+Forum
-msgid "KoboToolbox Community Forum"
-msgstr "KoboToolbox Gemeinschaftsforum"
+#: .Verst Forms+Community+Forum
+msgid "Verst Forms Community Forum"
+msgstr "Verst Forms Gemeinschaftsforum"
 
 #: .Post+your+questions+to+get+answers+from+experienced+Kobo+users+around+the+world
 msgid ""
