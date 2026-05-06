@@ -713,6 +713,19 @@ CONSTANCE_ADDITIONAL_FIELDS = {
     }],
 }
 
+# AI insights (Phase 2 backbone defaults; Phase 4 wires the real Anthropic
+# client behind the same flags).
+CONSTANCE_CONFIG['AI_INSIGHTS_ENABLED'] = (
+    False,
+    'Whether the AI Insights export type is offered to users. Off by default '
+    'so deployments without an Anthropic key still build and run.',
+)
+CONSTANCE_CONFIG['AI_INSIGHTS_PROVIDER'] = (
+    'mock',
+    'Insights backend: "mock" (Phase 2 deterministic placeholder) or '
+    '"anthropic" (Phase 4, requires ANTHROPIC_API_KEY).',
+)
+
 CONSTANCE_CONFIG_FIELDSETS = {
     'General Options': (
         'REGISTRATION_OPEN',
@@ -743,6 +756,10 @@ CONSTANCE_CONFIG_FIELDSETS = {
     'Rest Services': (
         'ALLOW_UNSECURED_HOOK_ENDPOINTS',
         'HOOK_MAX_RETRIES',
+    ),
+    'AI Insights': (
+        'AI_INSIGHTS_ENABLED',
+        'AI_INSIGHTS_PROVIDER',
     ),
     'Natural language processing': (
         'ASR_MT_INVITEE_USERNAMES',

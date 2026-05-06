@@ -28,9 +28,12 @@ from rest_framework import serializers
 from rest_framework.request import Request
 from rest_framework.reverse import reverse
 
+from constance import config as constance_config
+
+from kpi.export_insights import EXPORT_TYPE_AI_INSIGHTS
 from kpi.fields import ReadOnlyJSONField
-from kpi.models import Asset, SubmissionExportTask
-from kpi.tasks import export_in_background
+from kpi.models import AIInsightsExportTask, Asset, SubmissionExportTask
+from kpi.tasks import ai_insights_export_in_background, export_in_background
 from kpi.utils.export_task import format_exception_values
 from kpi.utils.object_permission import get_database_user
 
@@ -62,6 +65,19 @@ class ExportTaskSerializer(serializers.ModelSerializer):
     def create(self, validated_data: dict) -> SubmissionExportTask:
         # Create a new export task
         user = get_database_user(self._get_request.user)
+        export_type = validated_data.get(EXPORT_SETTING_TYPE)
+
+        if export_type == EXPORT_TYPE_AI_INSIGHTS:
+            export_task = AIInsightsExportTask.objects.create(
+                user=user, data=validated_data
+            )
+            transaction.on_commit(
+                lambda: ai_insights_export_in_background.delay(
+                    export_task_uid=export_task.uid
+                )
+            )
+            return export_task
+
         export_task = SubmissionExportTask.objects.create(
             user=user, data=validated_data
         )
@@ -255,11 +271,14 @@ class ExportTaskSerializer(serializers.ModelSerializer):
 
     def validate_type(self, data: dict) -> str:
         export_type = data[EXPORT_SETTING_TYPE]
-        if export_type not in VALID_EXPORT_TYPES:
+        valid_types = list(VALID_EXPORT_TYPES)
+        if getattr(constance_config, 'AI_INSIGHTS_ENABLED', False):
+            valid_types.append(EXPORT_TYPE_AI_INSIGHTS)
+        if export_type not in valid_types:
             raise serializers.ValidationError(
                 {
                     EXPORT_SETTING_TYPE: t('Must be either {}').format(
-                        format_exception_values(VALID_EXPORT_TYPES)
+                        format_exception_values(valid_types)
                     )
                 }
             )

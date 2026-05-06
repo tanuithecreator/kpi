@@ -52,6 +52,20 @@ def export_in_background(export_task_uid):
     autoretry_for=(ObjectDoesNotExist,),
     max_retries=settings.MAX_RETRIES_FOR_IMPORT_EXPORT_TASK,
     retry_backoff=True,
+    queue='kpi_long_running_tasks_queue',
+)
+def ai_insights_export_in_background(export_task_uid):
+    # Phase 2 backbone. Runs against MockInsightsClient by default; flip the
+    # AI_INSIGHTS_PROVIDER constance flag once Phase 4 lands the real client.
+    from kpi.models import AIInsightsExportTask
+    export_task = AIInsightsExportTask.objects.get(uid=export_task_uid)
+    export_task.run()
+
+
+@celery_app.task(
+    autoretry_for=(ObjectDoesNotExist,),
+    max_retries=settings.MAX_RETRIES_FOR_IMPORT_EXPORT_TASK,
+    retry_backoff=True,
 )
 def export_task_in_background(
     export_task_uid: str, username: str, export_task_name: str
