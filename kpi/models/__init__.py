@@ -9,6 +9,7 @@ from .asset_user_partial_permission import AssetUserPartialPermission
 from .extra_project_metadata_field import ExtraProjectMetadataField, ExtraProjectMetadataFieldType # noqa F401
 from .object_permission import ObjectPermission
 from .import_export_task import (  # noqa F401
+    AIInsightsExportTask,
     SubmissionExportTask,
     ImportTask,
     ProjectViewExportTask,

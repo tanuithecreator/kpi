@@ -1183,6 +1183,91 @@ class SubmissionExportTask(SubmissionExportTaskBase):
         self.remove_excess(self.user, source_url)
 
 
+class AIInsightsExportTask(SubmissionExportTaskBase):
+    """
+    Cross-submission AI insights export. Produces a .zip containing an
+    insights-augmented XLSX and a narrative PPTX.
+
+    Phase 2: runs against MockInsightsClient so the entire pipeline
+    (Celery, storage, status polling, frontend) can land before the real
+    Anthropic client (Phase 4) is wired up.
+    """
+
+    class Meta:
+        proxy = True
+        app_label = 'kpi'
+
+    def _run_task(self, messages):
+        # Imported lazily so the rest of the kpi app can boot in deployments
+        # where openpyxl/python-pptx happen to be missing (the feature flag
+        # gates user-facing access; this guard keeps the module importable).
+        import tempfile
+        import zipfile
+        from pathlib import Path
+
+        from constance import config as constance_config
+
+        from kpi.export_insights import (
+            EXPORT_TYPE_AI_INSIGHTS,
+            MockInsightsClient,
+        )
+        from kpi.export_insights.payload import build_payload
+        from kpi.export_insights.renderers.pptx import render_pptx
+        from kpi.export_insights.renderers.xlsx import render_xlsx
+
+        try:
+            source_url = self.data['source']
+        except KeyError:
+            raise Exception('no source specified for the export')
+
+        self.log_and_mark_stuck_as_errored(self.user, source_url)
+
+        provider = getattr(constance_config, 'AI_INSIGHTS_PROVIDER', 'mock')
+        if provider == 'mock':
+            client = MockInsightsClient()
+        else:
+            # Phase 4 lands AnthropicInsightsClient. For Phase 2 backbone we
+            # raise loudly so an accidental flag flip in production fails
+            # closed instead of silently producing empty insights.
+            raise NotImplementedError(
+                f'AI_INSIGHTS_PROVIDER={provider!r} not yet implemented '
+                f'(Phase 4 work). Set provider back to "mock" to use the '
+                f'placeholder client.'
+            )
+
+        # Phase 2: run against an empty submission stream. Phase 3 calls
+        # asset.deployment.get_submissions() with the user's permission scope
+        # and feeds that into build_payload / a stratified sampler.
+        payload_dict = build_payload(self.asset, submission_stream=[])
+        insights = client.generate(payload_dict)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            xlsx_path = tmp_path / 'insights.xlsx'
+            pptx_path = tmp_path / 'insights.pptx'
+            zip_path = tmp_path / f'{self.uid}_ai_insights.zip'
+
+            render_xlsx(insights, xlsx_path)
+            render_pptx(insights, pptx_path)
+
+            with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as zf:
+                zf.write(xlsx_path, arcname=xlsx_path.name)
+                zf.write(pptx_path, arcname=pptx_path.name)
+
+            absolute_filepath = self.get_absolute_filepath(
+                f'{self.uid}_{EXPORT_TYPE_AI_INSIGHTS}.zip'
+            )
+            with self.result.storage.open(absolute_filepath, 'wb') as out:
+                with open(zip_path, 'rb') as zin:
+                    out.write(zin.read())
+
+        self.result = absolute_filepath
+        if not self.pk:
+            self.save()
+        else:
+            self.save(update_fields=['result'])
+
+
 class SubmissionSynchronousExport(SubmissionExportTaskBase):
     """
     A synchronous export, with significant limitations on processing time, but
