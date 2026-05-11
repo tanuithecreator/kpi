@@ -41,12 +41,15 @@ $kobo-white: hsl(0deg 0% 100%); // #ffffff
  * Primary colours & shades
  */
 
-$kobo-dark-blue: hsl(207deg 77% 32%); // #135991
-$kobo-hover-blue: hsl(207deg 77% 43%); // #1977c2
-$kobo-blue: hsl(207deg 90% 54%); // #2095f3
-$kobo-mid-blue: hsl(207deg 90% 77%); // #8fcaf9 (previously $kobo-alt-blue)
-$kobo-light-blue: hsl(207deg 88% 91%); // #d2e9fc (previously $kobo-mid-blue)
-$kobo-bg-blue: hsl(206deg 84% 95%); // #e8f4fd (previously $kobo-light-blue)
+// Verst green palette (locked 2026-05-06; sourced from Carbon Market News
+// Digest user guide). Variable names retained as $kobo-* for Phase 1a to keep
+// the rebase delta against upstream minimal; renaming is a Phase 1b concern.
+$kobo-dark-blue: #0F7A52; // hsl(158deg 78% 27%) — headings on light bg
+$kobo-hover-blue: #179262; // hsl(157deg 73% 33%) — hover states
+$kobo-blue: #1EA373; // hsl(158deg 69% 38%) — primary brand
+$kobo-mid-blue: #3FBA8E; // hsl(159deg 49% 49%) — accents, icons
+$kobo-light-blue: #A6DCC4; // hsl(153deg 44% 76%) — derived light tint
+$kobo-bg-blue: #E6F5EE; // hsl(152deg 43% 93%) — card backgrounds
 
 $kobo-dark-teal: hsl(185deg 57% 25%); // #1b5e64
 $kobo-hover-teal: hsl(185deg 57% 35%); // #26838c

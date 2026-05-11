@@ -35,16 +35,18 @@ export const themeKobo = createTheme({
       'hsl(0, 0%, 100%)', // [9] #ffffff, white background
     ],
     blue: [
+      // Verst green palette (locked 2026-05-06). Array key kept as "blue" for
+      // Phase 1a so primaryColor reference doesn't churn; rename in Phase 1b.
       '#000',
       '#000',
       '#000',
       '#000',
-      'hsl(207, 77%, 32%)', // #135991,
-      'hsl(207, 77%, 43%)', // #1977c2,
-      'hsl(207, 90%, 54%)', // #2095f3,
-      'hsl(207, 90%, 77%)', // #8fcaf9, (previously $kobo-alt-blue)
-      'hsl(207, 88%, 91%)', // #d2e9fc, (previously $kobo-mid-blue)
-      'hsl(206, 84%, 95%)', // #e8f4fd, (previously $kobo-light-blue)
+      '#0F7A52', // dark — headings on light bg
+      '#179262', // hover
+      '#1EA373', // primary brand
+      '#3FBA8E', // mid — accents, icons
+      '#A6DCC4', // light tint
+      '#E6F5EE', // bg
     ],
     teal: [
       '#000',
