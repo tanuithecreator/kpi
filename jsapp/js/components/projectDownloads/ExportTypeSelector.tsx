@@ -50,9 +50,11 @@ export default class ExportTypeSelector extends React.Component<ExportTypeSelect
   }
 
   render() {
-    // make xls topmost (as most popular)
+    // make xls topmost (as most popular); AI Insights pinned just under it
+    // so the new capability is discoverable without burying defaults.
     const exportTypesOptions: ExportTypeDefinition[] = [
       EXPORT_TYPES.xls,
+      EXPORT_TYPES.ai_insights,
       EXPORT_TYPES.csv,
       EXPORT_TYPES.geojson,
       EXPORT_TYPES.spss_labels,
