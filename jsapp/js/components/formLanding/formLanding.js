@@ -540,7 +540,7 @@ class FormLanding extends React.Component {
     }
 
     return (
-      <DocumentTitle title={`${docTitle} | KoboToolbox`}>
+      <DocumentTitle title={`${docTitle} | Verst Forms`}>
         <bem.FormView m='form'>
           <LimitNotifications />
           <bem.FormView__row>

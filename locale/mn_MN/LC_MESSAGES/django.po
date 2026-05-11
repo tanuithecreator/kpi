@@ -8,7 +8,7 @@
 # Tselmeg Chuluunbaatar, 2022
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-11-23 01:27+0000\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -174,12 +174,12 @@ msgid "Click here to create a new account"
 msgstr ""
 
 #: kpi/templates/registration/activation_email.txt:2
-msgid "Thanks for signing up with KoboToolbox!"
+msgid "Thanks for signing up with Verst Forms!"
 msgstr ""
 
 #: kpi/templates/registration/activation_email.txt:4
 msgid ""
-"Confirming your account will give you access to KoboToolbox applications. "
+"Confirming your account will give you access to Verst Forms applications. "
 "Please visit the following URL to finish activation of your new account."
 msgstr ""
 
@@ -196,7 +196,7 @@ msgid ""
 msgstr ""
 
 #: kpi/templates/registration/activation_email_subject.txt:2
-msgid "Activate your KoboToolbox Account"
+msgid "Activate your Verst Forms Account"
 msgstr ""
 
 #: kpi/templates/registration/login.html:12
@@ -254,7 +254,7 @@ msgid "Account created!"
 msgstr ""
 
 #: kpi/templates/registration/registration_complete.html:11
-msgid "Thanks for creating a KoboToolbox account."
+msgid "Thanks for creating a Verst Forms account."
 msgstr ""
 
 #: kpi/templates/registration/registration_complete.html:14

@@ -49,7 +49,7 @@ class ProjectOwnershipMailTestCase(KpiTestCase):
 
         self.assertEqual(mail.outbox[0].to[0], self.someuser.email)
         self.assertEqual(
-            mail.outbox[0].subject, 'KoboToolbox project ownership transfer accepted'
+            mail.outbox[0].subject, 'Verst Forms project ownership transfer accepted'
         )
 
     def test_sender_receives_new_owner_refusal(self):
@@ -64,7 +64,7 @@ class ProjectOwnershipMailTestCase(KpiTestCase):
 
         self.assertEqual(mail.outbox[0].to[0], self.someuser.email)
         self.assertEqual(
-            mail.outbox[0].subject, 'KoboToolbox project ownership transfer incomplete'
+            mail.outbox[0].subject, 'Verst Forms project ownership transfer incomplete'
         )
 
     @override_config(PROJECT_OWNERSHIP_INVITE_EXPIRY=0)
@@ -88,7 +88,7 @@ class ProjectOwnershipMailTestCase(KpiTestCase):
         self.assertEqual(mail.outbox[0].to[0], 'admin@admin.com')
         self.assertEqual(
             mail.outbox[0].subject,
-            'KoboToolbox Notifications: Project ownership transfer failure',
+            'Verst Forms Notifications: Project ownership transfer failure',
         )
 
     def test_recipient_as_org_member_receives_invite(self):

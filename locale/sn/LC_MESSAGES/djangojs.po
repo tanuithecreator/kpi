@@ -3,7 +3,7 @@
 # Gift Murombo, 2021
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 17:53+0200\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -3653,13 +3653,13 @@ msgstr ""
 msgid "Community Forum"
 msgstr ""
 
-#: .Connect+with+thousands+of+KoboToolbox+users,+ask+questions,+and+share+ideas.
+#: .Connect+with+thousands+of+Verst Forms+users,+ask+questions,+and+share+ideas.
 msgid ""
-"Connect with thousands of KoboToolbox users, ask questions, and share ideas."
+"Connect with thousands of Verst Forms users, ask questions, and share ideas."
 msgstr ""
 
-#: .KoboToolbox+Academy
-msgid "KoboToolbox Academy"
+#: .Verst Forms+Academy
+msgid "Verst Forms Academy"
 msgstr ""
 
 #: .Enroll+in+an+online+self-paced+course+designed+by+Kobo+staff+experts.
@@ -5506,9 +5506,9 @@ msgstr ""
 msgid "Single-Sign On"
 msgstr ""
 
-#: .Connect+your+KoboToolbox+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
+#: .Connect+your+Verst Forms+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
 msgid ""
-"Connect your KoboToolbox account with your organization's identity provider "
+"Connect your Verst Forms account with your organization's identity provider "
 "for single-sign on (SSO). Afterwards, you will only be able to sign in via "
 "SSO unless you disable this setting here. This will also update your email "
 "address in case your current address is different."
@@ -6233,8 +6233,8 @@ msgstr ""
 msgid "File Storage"
 msgstr ""
 
-#: .Get+up+to+50GB+of+media+storage+on+a+KoboToolbox+public+server.
-msgid "Get up to 50GB of media storage on a KoboToolbox public server."
+#: .Get+up+to+50GB+of+media+storage+on+a+Verst Forms+public+server.
+msgid "Get up to 50GB of media storage on a Verst Forms public server."
 msgstr ""
 
 #: .Buy+now

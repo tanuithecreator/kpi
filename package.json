@@ -1,7 +1,7 @@
 {
   "name": "@kobotoolbox/kpi",
   "version": "2.0.0",
-  "description": "KoboToolbox frontend interface.",
+  "description": "Verst Forms frontend interface.",
   "engines": {
     "node": "^20.18.1 || ^22.4.1"
   },

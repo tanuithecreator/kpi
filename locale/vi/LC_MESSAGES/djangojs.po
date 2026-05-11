@@ -3,7 +3,7 @@
 # Jackie <jackie@kobotoolbox.org>, 2024
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 17:53+0200\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -3653,13 +3653,13 @@ msgstr ""
 msgid "Community Forum"
 msgstr ""
 
-#: .Connect+with+thousands+of+KoboToolbox+users,+ask+questions,+and+share+ideas.
+#: .Connect+with+thousands+of+Verst Forms+users,+ask+questions,+and+share+ideas.
 msgid ""
-"Connect with thousands of KoboToolbox users, ask questions, and share ideas."
+"Connect with thousands of Verst Forms users, ask questions, and share ideas."
 msgstr ""
 
-#: .KoboToolbox+Academy
-msgid "KoboToolbox Academy"
+#: .Verst Forms+Academy
+msgid "Verst Forms Academy"
 msgstr ""
 
 #: .Enroll+in+an+online+self-paced+course+designed+by+Kobo+staff+experts.
@@ -5506,13 +5506,13 @@ msgstr "Email đã được gửi lại: ##TIMESTAMP##"
 msgid "Single-Sign On"
 msgstr "Đăng nhập một lần"
 
-#: .Connect+your+KoboToolbox+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
+#: .Connect+your+Verst Forms+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
 msgid ""
-"Connect your KoboToolbox account with your organization's identity provider "
+"Connect your Verst Forms account with your organization's identity provider "
 "for single-sign on (SSO). Afterwards, you will only be able to sign in via "
 "SSO unless you disable this setting here. This will also update your email "
 "address in case your current address is different."
-msgstr "Hãy kết nối tài khoản KoboToolbox với nhà cung cấp danh tính của tổ chức để có thể đăng nhập một lần (SSO). Sau đó, bạn sẽ chỉ có thể đăng nhập bằng SSO, trừ khi bạn tắt cài đặt này ở đây. Việc này cũng sẽ cập nhật địa chỉ email của bạn trong trường hợp địa chỉ hiện tại của bạn là một email khác."
+msgstr "Hãy kết nối tài khoản Verst Forms với nhà cung cấp danh tính của tổ chức để có thể đăng nhập một lần (SSO). Sau đó, bạn sẽ chỉ có thể đăng nhập bằng SSO, trừ khi bạn tắt cài đặt này ở đây. Việc này cũng sẽ cập nhật địa chỉ email của bạn trong trường hợp địa chỉ hiện tại của bạn là một email khác."
 
 #: .Already+connected
 msgid "Already connected"
@@ -6233,9 +6233,9 @@ msgstr "Tăng số phút phiên âm và số ký tự dịch của bạn."
 msgid "File Storage"
 msgstr "Lưu trữ tệp"
 
-#: .Get+up+to+50GB+of+media+storage+on+a+KoboToolbox+public+server.
-msgid "Get up to 50GB of media storage on a KoboToolbox public server."
-msgstr "Nhận tới 50GB dung lượng lưu trữ trên máy chủ công cộng của KoboToolbox."
+#: .Get+up+to+50GB+of+media+storage+on+a+Verst Forms+public+server.
+msgid "Get up to 50GB of media storage on a Verst Forms public server."
+msgstr "Nhận tới 50GB dung lượng lưu trữ trên máy chủ công cộng của Verst Forms."
 
 #: .Buy+now
 msgid "Buy now"

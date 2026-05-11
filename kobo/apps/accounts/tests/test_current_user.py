@@ -103,7 +103,7 @@ class CurrentUserAPITestCase(APITestCase):
         }
         self.client.post(reverse('account_reset_password'), data)
         assert len(mail.outbox) == 1
-        assert mail.outbox[0].subject == 'KoboToolbox Password Reset'
+        assert mail.outbox[0].subject == 'Verst Forms Password Reset'
         reset_link = re.search(
             r'(?P<url>http://testserver\S+)', mail.outbox[0].body
         ).group('url')

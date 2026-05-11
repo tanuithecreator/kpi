@@ -137,7 +137,7 @@ class ServiceDefinitionInterface(metaclass=ABCMeta):
         )
         request_kwargs.get('headers').update(
             {
-                'User-Agent': 'KoboToolbox external service {}#{}'.format(
+                'User-Agent': 'Verst Forms external service {}#{}'.format(
                     public_domain, self._hook.uid
                 )
             }

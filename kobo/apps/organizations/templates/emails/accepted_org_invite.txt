@@ -5,4 +5,4 @@
 
 {% trans "All projects, submissions, data storage, transcription and translation usage for their projects will be transferred to you." %}
 
-- KoboToolbox
+- Verst Forms

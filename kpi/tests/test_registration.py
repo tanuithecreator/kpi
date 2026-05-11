@@ -142,7 +142,7 @@ class RegistrationTestCase(TestCase):
         )
         self.assertIn(
             b'Account creation restricted for this server. '
-            b'Your organization uses a separate private KoboToolbox server. '
+            b'Your organization uses a separate private Verst Forms server. '
             b'Please contact your organization support team for assistance.',
             response.content
         )

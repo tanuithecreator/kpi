@@ -1,11 +1,11 @@
 openapi: 3.0.3
 info:
-  title: KoboToolbox OpenRosa API
+  title: Verst Forms OpenRosa API
   version: openrosa
   description: |-
-    Welcome to the documentation for the KoboToolbox OpenRosa API. Data collection clients, including KoboCollect and web forms, use the API endpoints described here to retrieve surveys and upload submissions.
+    Welcome to the documentation for the Verst Forms OpenRosa API. Data collection clients, including KoboCollect and web forms, use the API endpoints described here to retrieve surveys and upload submissions.
 
-    Our separate documentation of the primary KoboToolbox API endpoints, used to manage projects and data, can be found [here](/api/v2/docs/).
+    Our separate documentation of the primary Verst Forms API endpoints, used to manage projects and data, can be found [here](/api/v2/docs/).
 paths:
   /{username}/formList:
     get:

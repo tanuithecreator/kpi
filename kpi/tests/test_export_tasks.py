@@ -60,7 +60,7 @@ class ExportTaskInBackgroundTests(TestCase):
         root_url = settings.KOBOFORM_URL
         expected_file_path = self.task.result.url
         expected_message = (
-            'Hello {},\n\n' 'Your report is complete: {}\n\n' 'Regards,\n' 'KoboToolbox'
+            'Hello {},\n\n' 'Your report is complete: {}\n\n' 'Regards,\n' 'Verst Forms'
         ).format(
             self.user.username,
             f'{root_url}{expected_file_path}',

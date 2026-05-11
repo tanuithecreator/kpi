@@ -33,7 +33,7 @@
 # Yann Bourgeois, 2021
 msgid ""
 msgstr ""
-"Project-Id-Version: KoboToolbox\n"
+"Project-Id-Version: Verst Forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 17:53+0200\n"
 "PO-Revision-Date: 2016-03-14 19:56+0000\n"
@@ -3683,14 +3683,14 @@ msgstr " Trouvez les réponses à vos questions dans notre vaste bibliothèque 
 msgid "Community Forum"
 msgstr "Forum communautaire"
 
-#: .Connect+with+thousands+of+KoboToolbox+users,+ask+questions,+and+share+ideas.
+#: .Connect+with+thousands+of+Verst Forms+users,+ask+questions,+and+share+ideas.
 msgid ""
-"Connect with thousands of KoboToolbox users, ask questions, and share ideas."
-msgstr " Rejoignez des milliers d'utilisateurs de KoboToolbox, posez des questions et partagez vos idées."
+"Connect with thousands of Verst Forms users, ask questions, and share ideas."
+msgstr " Rejoignez des milliers d'utilisateurs de Verst Forms, posez des questions et partagez vos idées."
 
-#: .KoboToolbox+Academy
-msgid "KoboToolbox Academy"
-msgstr "KoboToolbox Academy"
+#: .Verst Forms+Academy
+msgid "Verst Forms Academy"
+msgstr "Verst Forms Academy"
 
 #: .Enroll+in+an+online+self-paced+course+designed+by+Kobo+staff+experts.
 msgid "Enroll in an online self-paced course designed by Kobo staff experts."
@@ -5536,13 +5536,13 @@ msgstr "L’email a été renvoyé : ##TIMESTAMP##"
 msgid "Single-Sign On"
 msgstr "Authentification unique"
 
-#: .Connect+your+KoboToolbox+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
+#: .Connect+your+Verst Forms+account+with+your+organization%27s+identity+provider+for+single-sign+on+(SSO).+Afterwards,+you+will+only+be+able+to+sign+in+via+SSO+unless+you+disable+this+setting+here.+This+will+also+update+your+email+address+in+case+your+current+address+is+different.
 msgid ""
-"Connect your KoboToolbox account with your organization's identity provider "
+"Connect your Verst Forms account with your organization's identity provider "
 "for single-sign on (SSO). Afterwards, you will only be able to sign in via "
 "SSO unless you disable this setting here. This will also update your email "
 "address in case your current address is different."
-msgstr "Connectez votre compte KoboToolbox au fournisseur d’identité de votre organisation pour une authentification unique (SSO). Ensuite, vous pourrez uniquement vous connecter via SSO, sauf si vous désactivez ce paramètre ici. Cela mettra également à jour votre adresse email au cas où votre adresse actuelle serait différente."
+msgstr "Connectez votre compte Verst Forms au fournisseur d’identité de votre organisation pour une authentification unique (SSO). Ensuite, vous pourrez uniquement vous connecter via SSO, sauf si vous désactivez ce paramètre ici. Cela mettra également à jour votre adresse email au cas où votre adresse actuelle serait différente."
 
 #: .Already+connected
 msgid "Already connected"
@@ -6263,9 +6263,9 @@ msgstr "Augmentez le nombre de minutes de transcription et de caractères de tra
 msgid "File Storage"
 msgstr "Stockage de fichiers"
 
-#: .Get+up+to+50GB+of+media+storage+on+a+KoboToolbox+public+server.
-msgid "Get up to 50GB of media storage on a KoboToolbox public server."
-msgstr "Bénéficiez d'une capacité de stockage de 50 Go sur un serveur public KoboToolbox."
+#: .Get+up+to+50GB+of+media+storage+on+a+Verst Forms+public+server.
+msgid "Get up to 50GB of media storage on a Verst Forms public server."
+msgstr "Bénéficiez d'une capacité de stockage de 50 Go sur un serveur public Verst Forms."
 
 #: .Buy+now
 msgid "Buy now"

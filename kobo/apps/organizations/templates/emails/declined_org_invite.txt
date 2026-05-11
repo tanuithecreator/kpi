@@ -3,4 +3,4 @@
 
 {% blocktrans trimmed %}{{ recipient }} has declined your request to join {{ organization_name }} organization.{% endblocktrans %}
 
-- KoboToolbox
+- Verst Forms

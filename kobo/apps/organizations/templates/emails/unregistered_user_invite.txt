@@ -1,7 +1,7 @@
 {% load i18n %}
 {% trans "Hello," %}
 
-{% blocktrans trimmed %}We’d like to give you a warm welcome to KoboToolbox. You’re invited to join {{ organization_name }} organization as {{recipient_role}} with {{ recipient_username }}. {% endblocktrans %}
+{% blocktrans trimmed %}We’d like to give you a warm welcome to Verst Forms. You’re invited to join {{ organization_name }} organization as {{recipient_role}} with {{ recipient_username }}. {% endblocktrans %}
 
 {% trans "What joining the organization means for you:" %}
 * {% trans "You will benefit from higher usage limits and additional features, as well as priority user support." %}
@@ -13,4 +13,4 @@
 {% trans "Once you have finished creating your account, respond to this invitation using the following link:" %}
 {% blocktrans trimmed %}{{ base_url }}/#/projects/home?organization_invite={{ invite_uid }}&organization_id={{ organization_id }}{% endblocktrans %}
 
-- KoboToolbox
+- Verst Forms
