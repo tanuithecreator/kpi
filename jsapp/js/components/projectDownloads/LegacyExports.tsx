@@ -45,6 +45,11 @@ export default class LegacyExports extends React.Component<LegacyExportsProps, L
 
   render() {
     const exportType = this.state.selectedExportType.value as keyof typeof ExportTypeName
+    type LegacyDownloadKey = keyof NonNullable<AssetResponse['deployment__data_download_links']>
+    const downloadLink =
+      exportType === EXPORT_TYPES.ai_insights.value
+        ? undefined
+        : this.props.asset.deployment__data_download_links?.[exportType as LegacyDownloadKey]
 
     return (
       <bem.FormView__cell m={['box', 'padding']}>
@@ -63,7 +68,7 @@ export default class LegacyExports extends React.Component<LegacyExportsProps, L
         )}
 
         <div className='project-downloads__legacy-iframe-wrapper'>
-          <iframe src={this.props.asset.deployment__data_download_links?.[exportType]} />
+          <iframe src={downloadLink} />
         </div>
       </bem.FormView__cell>
     )

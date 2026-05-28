@@ -449,8 +449,9 @@ export default class ProjectExportsCreator extends React.Component<
     // Cast through `never` mirrors the existing pattern at the bottom of this
     // function for fields the strict ExportSettingRequest type does not list.
     if (this.state.selectedExportType.value === EXPORT_TYPES.ai_insights.value) {
-      ;(payload.export_settings as Record<string, unknown>).share_raw_rows = this.state.isAiInsightsRawRowsEnabled
-      ;(payload.export_settings as Record<string, unknown>).sample_size = this.state.aiInsightsSampleSize
+      const aiExtra = payload.export_settings as unknown as Record<string, unknown>
+      aiExtra.share_raw_rows = this.state.isAiInsightsRawRowsEnabled
+      aiExtra.sample_size = this.state.aiInsightsSampleSize
     }
 
     // if custom export is enabled, but there is no name provided
