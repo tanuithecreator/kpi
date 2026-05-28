@@ -7,6 +7,7 @@ export enum ExportTypeName {
   xls_legacy = 'xls_legacy',
   xls = 'xls',
   zip_legacy = 'zip_legacy',
+  ai_insights = 'ai_insights',
 }
 
 export interface ExportTypeDefinition {
@@ -24,6 +25,14 @@ export const EXPORT_TYPES: { [key in ExportTypeName]: ExportTypeDefinition } = O
   xls_legacy: { value: ExportTypeName.xls_legacy, label: t('XLS (legacy)'), isLegacy: true },
   xls: { value: ExportTypeName.xls, label: t('XLS'), isLegacy: false },
   zip_legacy: { value: ExportTypeName.zip_legacy, label: t('Media Attachments (ZIP)'), isLegacy: true },
+  ai_insights: { value: ExportTypeName.ai_insights, label: t('AI Insights (XLSX + PPTX)'), isLegacy: false },
+})
+
+export const AI_INSIGHTS_DEFAULTS = Object.freeze({
+  SHARE_RAW_ROWS: false,
+  SAMPLE_SIZE: 200,
+  SAMPLE_SIZE_MIN: 50,
+  SAMPLE_SIZE_MAX: 500,
 })
 
 export type ExportFormatName = '_default' | '_xml'

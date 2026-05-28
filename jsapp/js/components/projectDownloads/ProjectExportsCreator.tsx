@@ -15,6 +15,7 @@ import { PERMISSIONS_CODENAMES } from '#/components/permissions/permConstants'
 import { userCan } from '#/components/permissions/utils'
 import ExportTypeSelector from '#/components/projectDownloads/ExportTypeSelector'
 import {
+  AI_INSIGHTS_DEFAULTS,
   DEFAULT_EXPORT_SETTINGS,
   EXPORT_FORMATS,
   EXPORT_MULTIPLE_OPTIONS,
@@ -66,6 +67,8 @@ interface ProjectExportsCreatorState {
   isDateEnabled: boolean
   startDate: string
   endDate: string
+  isAiInsightsRawRowsEnabled: boolean
+  aiInsightsSampleSize: number
 }
 
 interface DefinedExportOption {
@@ -115,6 +118,8 @@ export default class ProjectExportsCreator extends React.Component<
       isDateEnabled: true,
       startDate: '',
       endDate: '',
+      isAiInsightsRawRowsEnabled: AI_INSIGHTS_DEFAULTS.SHARE_RAW_ROWS,
+      aiInsightsSampleSize: AI_INSIGHTS_DEFAULTS.SAMPLE_SIZE,
     }
 
     const allSelectableRows = this.getAllSelectableRows()
@@ -440,6 +445,14 @@ export default class ProjectExportsCreator extends React.Component<
       payload.export_settings.include_media_url = this.state.isIncludeMediaUrlEnabled
     }
 
+    // AI Insights: forward the raw-row opt-in + sample-size to the backend.
+    // Cast through `never` mirrors the existing pattern at the bottom of this
+    // function for fields the strict ExportSettingRequest type does not list.
+    if (this.state.selectedExportType.value === EXPORT_TYPES.ai_insights.value) {
+      ;(payload.export_settings as Record<string, unknown>).share_raw_rows = this.state.isAiInsightsRawRowsEnabled
+      ;(payload.export_settings as Record<string, unknown>).sample_size = this.state.aiInsightsSampleSize
+    }
+
     // if custom export is enabled, but there is no name provided
     // we generate a name for export ourselves
     if (this.state.isSaveCustomExportEnabled) {
@@ -685,6 +698,52 @@ export default class ProjectExportsCreator extends React.Component<
                 label={t('Include media URLs')}
               />
             </bem.ProjectDownloads__columnRow>
+          )}
+
+          {this.state.selectedExportType.value === EXPORT_TYPES.ai_insights.value && (
+            <>
+              <bem.ProjectDownloads__columnRow>
+                <Checkbox
+                  checked={this.state.isAiInsightsRawRowsEnabled}
+                  onChange={(newValue) => {
+                    this.clearSelectedDefinedExport()
+                    this.setState({ isAiInsightsRawRowsEnabled: newValue })
+                  }}
+                  label={t(
+                    'Include raw row sample (sends a PII-redacted subset of submissions to the AI provider)',
+                  )}
+                />
+              </bem.ProjectDownloads__columnRow>
+
+              <bem.ProjectDownloads__columnRow>
+                <div className='project-downloads-group-textbox'>
+                  <span
+                    className={cx('project-downloads-group-textbox__title', {
+                      'project-downloads-group-textbox__title--disabled': !this.state.isAiInsightsRawRowsEnabled,
+                    })}
+                  >
+                    {t('Sample size')}
+                  </span>
+
+                  <TextBox
+                    disabled={!this.state.isAiInsightsRawRowsEnabled}
+                    value={String(this.state.aiInsightsSampleSize)}
+                    type='number'
+                    onChange={(newValue) => {
+                      const parsed = parseInt(String(newValue), 10)
+                      const bounded = Number.isFinite(parsed)
+                        ? Math.min(
+                            Math.max(parsed, AI_INSIGHTS_DEFAULTS.SAMPLE_SIZE_MIN),
+                            AI_INSIGHTS_DEFAULTS.SAMPLE_SIZE_MAX,
+                          )
+                        : AI_INSIGHTS_DEFAULTS.SAMPLE_SIZE
+                      this.clearSelectedDefinedExport()
+                      this.setState({ aiInsightsSampleSize: bounded })
+                    }}
+                  />
+                </div>
+              </bem.ProjectDownloads__columnRow>
+            </>
           )}
 
           <bem.ProjectDownloads__columnRow>
