@@ -24,12 +24,23 @@ from collections.abc import Iterable, Mapping
 from typing import Any
 
 _EMAIL_RE = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
-# Phone-ish: optional country code, then 7+ digits with separators.
+# Phone-ish: catches separator-rich numbers, +country-prefixed numbers, and
+# plain 9-15 digit runs (e.g., Kenya `0712345678` or `712345678`). The plain
+# digit-run branch fires on 9+ consecutive digits, which avoids matching IDs
+# / years (4 digits) but still catches mobile numbers entered without
+# separators.
 _PHONE_RE = re.compile(
-    r'(?<!\d)(?:\+\d{1,3}[\s.-]?)?'
-    r'(?:\(?\d{2,4}\)?[\s.-]?)?'
-    r'\d{3,4}[\s.-]?\d{3,4}(?!\d)'
+    r'(?<!\d)('
+    # +country, optional area, then 7+ digits with separators
+    r'(?:\+\d{1,3}[\s.-]?)?(?:\(?\d{2,4}\)?[\s.-]?)\d{3,4}[\s.-]?\d{3,4}'
+    r'|'
+    # Plain digit run 9-15 (covers most international mobile formats)
+    r'\d{9,15}'
+    r')(?!\d)'
 )
+# Cap recursion depth defensively — a deeply nested repeat group or list
+# should not cause a stack overflow.
+_REDACT_MAX_DEPTH = 16
 
 DEFAULT_SAMPLE_SIZE = 200
 MAX_SAMPLE_SIZE = 500
@@ -53,8 +64,12 @@ def _redact_scalar(value: Any) -> Any:
 
 
 def _redact_row(
-    row: Mapping[str, Any], allow_fields: set[str] | None = None
+    row: Mapping[str, Any],
+    allow_fields: set[str] | None = None,
+    depth: int = 0,
 ) -> dict[str, Any]:
+    if depth > _REDACT_MAX_DEPTH:
+        return {}
     out: dict[str, Any] = {}
     for key, value in row.items():
         if key in _SAMPLE_ROW_DROP_KEYS:
@@ -63,10 +78,11 @@ def _redact_row(
             out[key] = value
             continue
         if isinstance(value, Mapping):
-            out[key] = _redact_row(value, allow_fields)
+            out[key] = _redact_row(value, allow_fields, depth + 1)
         elif isinstance(value, list):
             out[key] = [
-                _redact_row(item, allow_fields) if isinstance(item, Mapping)
+                _redact_row(item, allow_fields, depth + 1)
+                if isinstance(item, Mapping)
                 else _redact_scalar(item)
                 for item in value
             ]

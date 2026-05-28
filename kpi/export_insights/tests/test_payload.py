@@ -217,3 +217,41 @@ def test_build_payload_token_budget_drops_sample_when_oversized():
     assert payload['truncated_for_token_budget'] is True
     assert payload['sample']['rows'] == []
     assert payload['sample']['strategy'] == 'dropped_for_token_budget'
+
+
+# --- Security audit follow-ups (2026-05-28) --------------------------------
+
+def test_redact_phone_catches_no_separator_local_number():
+    """Bare 9-digit local mobiles (e.g. Kenya '712345678') must redact."""
+    assert _redact_scalar('reach me at 712345678 today') == (
+        'reach me at [REDACTED:phone] today'
+    )
+
+
+def test_redact_phone_catches_no_separator_with_country_prefix():
+    assert _redact_scalar('+254712345678 is mine') == (
+        '[REDACTED:phone] is mine'
+    )
+
+
+def test_redact_phone_does_not_match_4_digit_years():
+    """`2026` shouldn't trip the phone regex."""
+    out = _redact_scalar('submitted in 2026 around 14:30')
+    assert '[REDACTED' not in out
+
+
+def test_redact_row_depth_cap_short_circuits():
+    """A pathologically nested payload must not blow the stack."""
+    deep: dict = {'leaf': 'jane@example.com'}
+    for _ in range(50):
+        deep = {'nest': deep}
+    out = _redact_row(deep)
+    # The function returns; whatever is past the cap is dropped to {}.
+    assert isinstance(out, dict)
+
+
+def test_system_prompt_warns_against_prompt_injection():
+    """Defense-in-depth: system prompt explicitly marks user content as data."""
+    from kpi.export_insights.client import _SYSTEM_INSTRUCTIONS
+    assert 'trust boundary' in _SYSTEM_INSTRUCTIONS.lower()
+    assert 'ignore previous instructions' in _SYSTEM_INSTRUCTIONS.lower()
