@@ -1842,11 +1842,18 @@ LOGGING = {
             'format': '%(levelname)s %(message)s'
         },
     },
+    # Verst fork: scrub api keys, auth tokens, raw submission_* keys from logs.
+    'filters': {
+        'sensitive_data': {
+            '()': 'kpi.logging_filters.SensitiveDataFilter',
+        },
+    },
     'handlers': {
         'console': {
             'level': 'DEBUG',
             'class': 'logging.StreamHandler',
-            'formatter': 'verbose'
+            'formatter': 'verbose',
+            'filters': ['sensitive_data'],
         }
     },
     'loggers': {
@@ -1879,6 +1886,11 @@ if sentry_dsn:
         level=logging.INFO,  # Capture info and above as breadcrumbs
         event_level=logging.WARNING  # Send warnings as events
     )
+    # Verst fork: deep-scrub event payloads (extras, breadcrumbs, request data)
+    # before they leave the process. Catches AI keys and raw submission rows
+    # that might slip in via stack-frame locals.
+    from kpi.logging_filters import sentry_before_send
+
     sentry_sdk.init(
         dsn=sentry_dsn,
         integrations=[
@@ -1887,7 +1899,8 @@ if sentry_dsn:
             sentry_logging
         ],
         traces_sample_rate=env.float('SENTRY_TRACES_SAMPLE_RATE', 0.01),
-        send_default_pii=True
+        send_default_pii=True,
+        before_send=sentry_before_send,
     )
 
 
