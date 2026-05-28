@@ -725,6 +725,17 @@ CONSTANCE_CONFIG['AI_INSIGHTS_PROVIDER'] = (
     'Insights backend: "mock" (Phase 2 deterministic placeholder) or '
     '"anthropic" (Phase 4, requires ANTHROPIC_API_KEY).',
 )
+CONSTANCE_CONFIG['AI_INSIGHTS_MODEL'] = (
+    'claude-opus-4-7',
+    'Anthropic model ID used by the AI Insights export when '
+    'AI_INSIGHTS_PROVIDER == "anthropic".',
+)
+CONSTANCE_CONFIG['ANTHROPIC_API_KEY_OVERRIDE'] = (
+    '',
+    'Optional admin-set Anthropic API key. When non-empty, wins over the '
+    'ANTHROPIC_API_KEY environment variable. Leave blank to use the env '
+    'var. Never logged or exposed to non-admin users.',
+)
 
 CONSTANCE_CONFIG_FIELDSETS = {
     'General Options': (
@@ -760,6 +771,8 @@ CONSTANCE_CONFIG_FIELDSETS = {
     'AI Insights': (
         'AI_INSIGHTS_ENABLED',
         'AI_INSIGHTS_PROVIDER',
+        'AI_INSIGHTS_MODEL',
+        'ANTHROPIC_API_KEY_OVERRIDE',
     ),
     'Natural language processing': (
         'ASR_MT_INVITEE_USERNAMES',
