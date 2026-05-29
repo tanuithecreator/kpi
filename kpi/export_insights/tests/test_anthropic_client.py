@@ -44,7 +44,7 @@ class _Usage:
 class _FakeResponse:
     content: list[_Block]
     usage: _Usage
-    model: str = 'claude-opus-4-7'
+    model: str = 'claude-sonnet-4-6'
 
 
 class _FakeMessages:
@@ -160,7 +160,7 @@ def test_generate_uses_default_model_and_max_tokens():
     AnthropicInsightsClient(client=fake).generate(_payload_with_schema())
 
     call = fake.calls[0]
-    assert call['model'] == 'claude-opus-4-7'
+    assert call['model'] == 'claude-sonnet-4-6'
     assert call['max_tokens'] == AnthropicInsightsClient.DEFAULT_MAX_TOKENS
 
 
@@ -216,11 +216,11 @@ def test_generate_records_provenance_from_usage():
                 cache_read_input_tokens=900,
                 cache_creation_input_tokens=0,
             ),
-            model='claude-opus-4-7',
+            model='claude-sonnet-4-6',
         )
     ]
     result = AnthropicInsightsClient(client=fake).generate(_payload_with_schema())
-    assert result.model == 'claude-opus-4-7'
+    assert result.model == 'claude-sonnet-4-6'
     assert result.input_tokens == 1234
     assert result.output_tokens == 567
     assert result.cache_read_input_tokens == 900

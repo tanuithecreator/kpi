@@ -215,7 +215,11 @@ class AnthropicInsightsClient(InsightsClient):
     auto-retry is disabled here so our error reporting wraps each attempt.
     """
 
-    DEFAULT_MODEL = 'claude-opus-4-7'
+    # Sonnet 4.6 is the right default for survey synthesis: ~5x cheaper than
+    # Opus 4.7 (~$3/MTok in vs $15) and quality is more than adequate for
+    # cross-question themes, anomaly detection, and narrative summaries.
+    # Override via the AI_INSIGHTS_MODEL Constance setting per-deployment.
+    DEFAULT_MODEL = 'claude-sonnet-4-6'
     DEFAULT_MAX_TOKENS = 8000
     DEFAULT_TIMEOUT_SECONDS = 600
     DEFAULT_MAX_RETRIES = 3

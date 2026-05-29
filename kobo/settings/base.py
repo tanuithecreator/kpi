@@ -726,9 +726,12 @@ CONSTANCE_CONFIG['AI_INSIGHTS_PROVIDER'] = (
     '"anthropic" (Phase 4, requires ANTHROPIC_API_KEY).',
 )
 CONSTANCE_CONFIG['AI_INSIGHTS_MODEL'] = (
-    'claude-opus-4-7',
+    'claude-sonnet-4-6',
     'Anthropic model ID used by the AI Insights export when '
-    'AI_INSIGHTS_PROVIDER == "anthropic".',
+    'AI_INSIGHTS_PROVIDER == "anthropic". Sonnet 4.6 is the default — '
+    '~5x cheaper than Opus 4.7 with quality more than adequate for the '
+    'survey synthesis task. Flip to claude-opus-4-7 for high-stakes '
+    'analyses or claude-haiku-4-5-20251001 for cost-floor pilots.',
 )
 CONSTANCE_CONFIG['ANTHROPIC_API_KEY_OVERRIDE'] = (
     '',
